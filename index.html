@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PETROPERÚ Conecta | Plataforma Digital de Combustibles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- OVERLAY PARA MENÚ MÓVIL -->
+  <div id="sidebar-overlay" class="sidebar-overlay" aria-hidden="true"></div>
+
+  <!-- MENÚ LATERAL FIJO -->
+  <aside id="sidebar" class="sidebar" aria-label="Menú principal">
+    <div class="sidebar-header">
+      <div class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="2" width="20" height="20" rx="5" fill="#D51E2D"/>
+            <path d="M8 17V7H13.5C15.433 7 17 8.567 17 10.5C17 12.433 15.433 14 13.5 14H10.5V17H8Z" fill="#FFFFFF"/>
+          </svg>
+        </span>
+        <div class="brand-text">
+          <span class="brand-title">PETROPERÚ</span>
+          <span class="brand-subtitle">Conecta</span>
+        </div>
+      </div>
+      <button id="close-sidebar-btn" class="icon-btn mobile-only" aria-label="Cerrar menú">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="sidebar-segment-badge">
+      <span class="badge-dot"></span>
+      <span id="sidebar-segment-label">Conductores particulares</span>
+    </div>
+
+    <!-- NAVEGACIÓN: CONDUCTORES PARTICULARES -->
+    <nav id="nav-conductores" class="sidebar-nav active" aria-label="Navegación Conductores">
+      <button class="nav-item active" data-segment="conductores" data-view="cond-inicio">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+          <polyline points="9 22 9 12 15 12 15 22"></polyline>
+        </svg>
+        <span>Inicio</span>
+      </button>
+      <button class="nav-item" data-segment="conductores" data-view="cond-combustibles">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 22V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v17"></path>
+          <path d="M15 10h2a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h0a2 2 0 0 0 2-2V8l-3-3"></path>
+          <line x1="2" y1="22" x2="16" y2="22"></line>
+          <rect x="6" y="7" width="6" height="4" rx="1"></rect>
+        </svg>
+        <span>Combustibles</span>
+      </button>
+      <button class="nav-item" data-segment="conductores" data-view="cond-estaciones">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+          <circle cx="12" cy="10" r="3"></circle>
+        </svg>
+        <span>Estaciones</span>
+      </button>
+      <button class="nav-item" data-segment="conductores" data-view="cond-comparar">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3v18"></path>
+          <path d="M5 7h14"></path>
+          <path d="M5 7l-3 7h6l-3-7z"></path>
+          <path d="M19 7l-3 7h6l-3-7z"></path>
+          <line x1="8" y1="21" x2="16" y2="21"></line>
+        </svg>
+        <span>Comparar</span>
+      </button>
+      <button class="nav-item" data-segment="conductores" data-view="cond-petroasiste">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"></path>
+        </svg>
+        <span>PetroAsiste</span>
+      </button>
+    </nav>
+
+    <!-- NAVEGACIÓN: TRANSPORTISTAS INDEPENDIENTES -->
+    <nav id="nav-transportistas" class="sidebar-nav" aria-label="Navegación Transportistas">
+      <button class="nav-item active" data-segment="transportistas" data-view="trans-inicio">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+          <polyline points="9 22 9 12 15 12 15 22"></polyline>
+        </svg>
+        <span>Inicio</span>
+      </button>
+      <button class="nav-item" data-segment="transportistas" data-view="trans-planificar">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="1" y="3" width="15" height="13"></rect>
+          <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+          <circle cx="5.5" cy="18.5" r="2.5"></circle>
+          <circle cx="18.5" cy="18.5" r="2.5"></circle>
+        </svg>
+        <span>Planificar ruta</span>
+      </button>
+      <button class="nav-item" data-segment="transportistas" data-view="trans-estaciones">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+          <circle cx="12" cy="10" r="3"></circle>
+        </svg>
+        <span>Estaciones</span>
+      </button>
+      <button class="nav-item" data-segment="transportistas" data-view="trans-misrutas">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+        </svg>
+        <span>Mis rutas</span>
+      </button>
+      <button class="nav-item" data-segment="transportistas" data-view="trans-petroasiste">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"></path>
+        </svg>
+        <span>PetroAsiste</span>
+      </button>
+    </nav>
+
+    <!-- NAVEGACIÓN: EMPRESAS INDUSTRIALES Y MAYORISTAS -->
+    <nav id="nav-empresas" class="sidebar-nav" aria-label="Navegación Empresas">
+      <button class="nav-item active" data-segment="empresas" data-view="emp-inicio">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+          <polyline points="9 22 9 12 15 12 15 22"></polyline>
+        </svg>
+        <span>Inicio</span>
+      </button>
+      <button class="nav-item" data-segment="empresas" data-view="emp-cotizaciones">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+          <polyline points="14 2 14 8 20 8"></polyline>
+          <line x1="16" y1="13" x2="8" y2="13"></line>
+          <line x1="16" y1="17" x2="8" y2="17"></line>
+        </svg>
+        <span>Cotizaciones</span>
+      </button>
+      <button class="nav-item" data-segment="empresas" data-view="emp-pedidos">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+          <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+          <line x1="12" y1="22.08" x2="12" y2="12"></line>
+        </svg>
+        <span>Mis pedidos</span>
+      </button>
+      <button class="nav-item" data-segment="empresas" data-view="emp-documentos">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+        </svg>
+        <span>Documentos</span>
+      </button>
+      <button class="nav-item" data-segment="empresas" data-view="emp-petroasiste">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"></path>
+        </svg>
+        <span>PetroAsiste</span>
+      </button>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="prototype-tag">
+        <span class="status-dot"></span>
+        <span>Prototipo Interactivo v1.0</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- CONTENEDOR PRINCIPAL DE APLICACIÓN -->
+  <div class="app-wrapper">
+
+    <!-- BARRA SUPERIOR HORIZONTAL -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="menu-toggle-btn" class="icon-btn mobile-only" aria-label="Abrir menú">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
+        <div class="topbar-brand">
+          <span class="brand-mark small" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <rect x="2" y="2" width="20" height="20" rx="5" fill="#D51E2D"/>
+              <path d="M8 17V7H13.5C15.433 7 17 8.567 17 10.5C17 12.433 15.433 14 13.5 14H10.5V17H8Z" fill="#FFFFFF"/>
+            </svg>
+          </span>
+          <span class="topbar-title">PETROPERÚ <strong>Conecta</strong></span>
+        </div>
+      </div>
+
+      <!-- SELECTOR RÁPIDO DE SEGMENTOS (SIN RECARGAR PÁGINA) -->
+      <div class="segment-switcher" role="tablist" aria-label="Seleccionar perfil de usuario">
+        <button class="segment-tab active" role="tab" aria-selected="true" data-target-segment="conductores">
+          Conductores
+        </button>
+        <button class="segment-tab" role="tab" aria-selected="false" data-target-segment="transportistas">
+          Transportistas
+        </button>
+        <button class="segment-tab" role="tab" aria-selected="false" data-target-segment="empresas">
+          Empresas
+        </button>
+      </div>
+
+      <!-- ACCIONES DE USUARIO (NOTIFICACIONES Y PERFIL) -->
+      <div class="topbar-right">
+        <div class="topbar-action-wrapper">
+          <button id="notifications-btn" class="icon-btn" aria-label="Notificaciones" aria-expanded="false">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+              <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+            </svg>
+            <span class="notification-badge" id="notif-count">3</span>
+          </button>
+
+          <!-- DROPDOWN NOTIFICACIONES -->
+          <div id="notifications-dropdown" class="dropdown-panel hidden" role="region" aria-label="Notificaciones recientes">
+            <div class="dropdown-header">
+              <span>Notificaciones</span>
+              <button id="mark-read-btn" class="text-link-btn">Marcar leídas</button>
+            </div>
+            <ul class="dropdown-list" id="notifications-list">
+              <li class="dropdown-item unread">
+                <span class="notif-dot"></span>
+                <div>
+                  <p class="notif-title">Actualización de precios referenciales</p>
+                  <span class="notif-time">Hoy, 08:30 AM · Red de Estaciones Lima</span>
+                </div>
+              </li>
+              <li class="dropdown-item unread">
+                <span class="notif-dot"></span>
+                <div>
+                  <p class="notif-title">Stock confirmado en Ruta Panamericana Sur</p>
+                  <span class="notif-time">Ayer · Diésel B5 S-50 UV</span>
+                </div>
+              </li>
+              <li class="dropdown-item unread">
+                <span class="notif-dot"></span>
+                <div>
+                  <p class="notif-title">PetroAsiste disponible para consultas</p>
+                  <span class="notif-time">Asistente virtual simulado activo</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="topbar-action-wrapper">
+          <button id="profile-btn" class="profile-trigger" aria-label="Perfil de usuario" aria-expanded="false">
+            <span class="avatar-circle">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </span>
+            <span class="profile-name-label" id="header-profile-name">Carlos Mendoza</span>
+          </button>
+
+          <!-- DROPDOWN PERFIL -->
+          <div id="profile-dropdown" class="dropdown-panel hidden" role="region" aria-label="Información de perfil">
+            <div class="profile-card-info">
+              <strong id="dropdown-user-name">Carlos Mendoza</strong>
+              <span id="dropdown-user-role">Conductor Particular · Lima</span>
+            </div>
+            <div class="dropdown-divider"></div>
+            <button class="dropdown-action" data-switch-seg="conductores">Cambiar a Conductor</button>
+            <button class="dropdown-action" data-switch-seg="transportistas">Cambiar a Transportista</button>
+            <button class="dropdown-action" data-switch-seg="empresas">Cambiar a Empresa</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ÁREA DE CONTENIDO PRINCIPAL -->
+    <main class="main-content">
+
+      <!-- =====================================================================
+           INTERFAZ 1: CONDUCTORES PARTICULARES
+      ====================================================================== -->
+      <section id="segment-conductores" class="segment-container active" aria-label="Portal Conductores Particulares">
+
+        <!-- VISTA 1.1: INICIO CONDUCTORES -->
+        <div id="view-cond-inicio" class="view-section active">
+          <div class="page-header">
+            <h1>¡Bienvenido a PETROPERÚ Conecta!</h1>
+            <p class="page-subtitle">Consulta precios actualizados, ubica nuestras estaciones afiliadas y descubre el combustible ideal para el rendimiento de tu vehículo.</p>
+          </div>
+
+          <!-- BUSCADOR HORIZONTAL -->
+          <div class="search-bar-card">
+            <div class="search-input-group">
+              <span class="input-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D51E2D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <input type="text" id="cond-search-input" class="search-input" placeholder="Buscar estación por distrito o dirección" aria-label="Buscar estación por distrito o dirección">
+              <button id="cond-clear-search" class="clear-input-btn hidden" title="Limpiar búsqueda" aria-label="Limpiar búsqueda">&times;</button>
+            </div>
+            <button id="cond-search-btn" class="btn btn-primary search-submit-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <span>Buscar</span>
+            </button>
+          </div>
+
+          <!-- RESULTADOS DE BÚSQUEDA RÁPIDA (DINÁMICO) -->
+          <div id="cond-search-results-box" class="search-results-panel hidden">
+            <div class="panel-header-row">
+              <h3 id="cond-search-results-title">Estaciones encontradas</h3>
+              <button id="close-cond-results" class="text-link-btn">Ocultar resultados</button>
+            </div>
+            <div id="cond-search-results-list" class="stations-grid-compact"></div>
+          </div>
+
+          <!-- TARJETA RECOMENDACIÓN DE PETROASISTE -->
+          <div class="petroasiste-hero-card">
+            <div class="pa-content">
+              <div class="pa-badge-row">
+                <span class="pa-ai-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2L14.2 8.8L21 11L14.2 13.2L12 20L9.8 13.2L3 11L9.8 8.8L12 2Z" fill="#D51E2D"/>
+                    <circle cx="19" cy="4" r="1.5" fill="#D51E2D"/>
+                    <circle cx="5" cy="18" r="1.2" fill="#D51E2D"/>
+                  </svg>
+                </span>
+                <span class="pa-label">Recomendación de PetroAsiste</span>
+                <span class="sim-tag">Asistencia simulada</span>
+              </div>
+
+              <h2 class="pa-title">Combustible sugerido: <span id="pa-suggested-fuel" class="highlight-red">Gasohol 95 (Premium)</span></h2>
+              <p class="pa-description" id="pa-vehicle-desc">
+                Recomendación generada según tu vehículo registrado (<strong>Sedán / SUV Motor Multipunto - Año 2021</strong>). Mantiene limpia la cámara de combustión y optimiza el octanaje.
+              </p>
+
+              <div class="pa-actions">
+                <button id="pa-cond-detail-btn" class="btn btn-primary">Ver detalle</button>
+                <button id="pa-cond-change-vehicle-btn" class="btn btn-outline">Cambiar tipo de vehículo</button>
+              </div>
+            </div>
+
+            <!-- ILUSTRACIÓN VECTORIAL SURTIDOR ROJO -->
+            <div class="pa-illustration" aria-hidden="true">
+              <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+                <circle cx="60" cy="60" r="52" fill="#FFFFFF" fill-opacity="0.8"/>
+                <!-- Base surtidor -->
+                <rect x="34" y="92" width="44" height="8" rx="3" fill="#D51E2D"/>
+                <!-- Cuerpo surtidor -->
+                <rect x="38" y="28" width="36" height="64" rx="6" fill="#D51E2D"/>
+                <!-- Pantalla surtidor -->
+                <rect x="44" y="36" width="24" height="16" rx="3" fill="#FFFFFF"/>
+                <line x1="48" y1="42" x2="64" y2="42" stroke="#2D3134" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="48" y1="47" x2="58" y2="47" stroke="#D51E2D" stroke-width="2.5" stroke-linecap="round"/>
+                <!-- Detalle emblema -->
+                <circle cx="56" cy="68" r="7" fill="#FFFFFF"/>
+                <path d="M54 71V65H57C58.1 65 59 65.9 59 67C59 68.1 58.1 69 57 69H55.5V71H54Z" fill="#D51E2D"/>
+                <!-- Manguera -->
+                <path d="M74 44H81C84.3137 44 87 46.6863 87 50V76C87 79.3137 84.3137 82 81 82H78" stroke="#D51E2D" stroke-width="4" stroke-linecap="round"/>
+                <!-- Pistola -->
+                <path d="M84 36L91 43L87 47L80 40L84 36Z" fill="#2D3134"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- TRES TARJETAS DE ACCESO DIRECTO -->
+          <div class="cards-grid-3">
+            <article class="feature-card" data-nav-target="cond-combustibles" tabindex="0" role="button">
+              <div class="feature-icon-box">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D51E2D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 22V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v17"></path>
+                  <path d="M15 10h2a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h0a2 2 0 0 0 2-2V8l-3-3"></path>
+                  <line x1="2" y1="22" x2="16" y2="22"></line>
+                  <rect x="6" y="7" width="6" height="4" rx="1"></rect>
+                </svg>
+              </div>
+              <h3>Ver combustibles</h3>
+              <p>Conoce las especificaciones técnicas, octanaje y beneficios de nuestra línea de gasoholes y diésel.</p>
+              <span class="card-link-indicator">Explorar catálogo &rarr;</span>
+            </article>
+
+            <article class="feature-card" data-nav-target="cond-comparar" tabindex="0" role="button">
+              <div class="feature-icon-box">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D51E2D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3v18"></path>
+                  <path d="M5 7h14"></path>
+                  <path d="M5 7l-3 7h6l-3-7z"></path>
+                  <path d="M19 7l-3 7h6l-3-7z"></path>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                </svg>
+              </div>
+              <h3>Comparar precios</h3>
+              <p>Compara tarifas referenciales por galón entre estaciones cercanas y calcula el costo de tu tanqueada.</p>
+              <span class="card-link-indicator">Comparar ahora &rarr;</span>
+            </article>
+
+            <article class="feature-card" data-nav-target="cond-estaciones" tabindex="0" role="button">
+              <div class="feature-icon-box">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D51E2D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <h3>Estaciones cercanas</h3>
+              <p>Encuentra grifos afiliados con servicios adicionales, horarios de atención y disponibilidad inmediata.</p>
+              <span class="card-link-indicator">Ver estaciones &rarr;</span>
+            </article>
+          </div>
+        </div>
+
+        <!-- VISTA 1.2: COMBUSTIBLES (CONDUCTORES) -->
+        <div id="view-cond-combustibles" class="view-section">
+          <div class="page-header">
+            <h1>Catálogo de Combustibles</h1>
+            <p class="page-subtitle">Portafolio de combustibles PETROPERÚ formulados con aditivos de última generación.</p>
+          </div>
+          <div id="fuels-catalog-grid" class="cards-grid-2"></div>
+        </div>
+
+        <!-- VISTA 1.3: ESTACIONES (CONDUCTORES) -->
+        <div id="view-cond-estaciones" class="view-section">
+          <div class="page-header">
+            <h1>Estaciones de Servicio Afiliadas</h1>
+            <p class="page-subtitle">Filtra por distrito para revisar disponibilidad y servicios en estación.</p>
+          </div>
+          <div class="filter-bar">
+            <select id="cond-district-filter" class="form-select" aria-label="Filtrar por distrito">
+              <option value="TODOS">Todos los distritos</option>
+              <option value="San Isidro">San Isidro</option>
+              <option value="Miraflores">Miraflores</option>
+              <option value="Surco">Santiago de Surco</option>
+              <option value="La Molina">La Molina</option>
+              <option value="San Borja">San Borja</option>
+              <option value="Lurín">Lurín</option>
+            </select>
+          </div>
+          <div id="cond-all-stations-list" class="cards-grid-2"></div>
+        </div>
+
+        <!-- VISTA 1.4: COMPARAR PRECIOS (CONDUCTORES) -->
+        <div id="view-cond-comparar" class="view-section">
+          <div class="page-header">
+            <h1>Comparador de Precios y Rendimiento</h1>
+            <p class="page-subtitle">Selecciona un combustible y calcula el gasto estimado según tus galones a cargar.</p>
+          </div>
+          <div class="white-card">
+            <div class="compare-controls">
+              <div class="form-group">
+                <label for="compare-fuel-select">Tipo de combustible</label>
+                <select id="compare-fuel-select" class="form-select">
+                  <option value="Gasohol Premium">Gasohol Premium (95/97)</option>
+                  <option value="Gasohol Regular">Gasohol Regular (90)</option>
+                  <option value="Diésel B5 S-50 UV">Diésel B5 S-50 UV</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="compare-gallons-input">Cantidad estimada (Galones)</label>
+                <input type="number" id="compare-gallons-input" class="form-input" value="10" min="1" max="50">
+              </div>
+            </div>
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Estación de Servicio</th>
+                    <th>Distrito</th>
+                    <th>Precio / Galón</th>
+                    <th>Total Estimado</th>
+                    <th>Estado</th>
+                  </tr>
+                </thead>
+                <tbody id="compare-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- VISTA 1.5: PETROASISTE (CONDUCTORES) -->
+        <div id="view-cond-petroasiste" class="view-section">
+          <div class="page-header">
+            <h1>PetroAsiste · Asesor Vehicular</h1>
+            <p class="page-subtitle">Simulador inteligente para elegir el octanaje adecuado según tu vehículo y uso.</p>
+          </div>
+          <div class="petroasiste-interactive-panel">
+            <div class="pa-sim-header">
+              <span class="pa-ai-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 2L14.2 8.8L21 11L14.2 13.2L12 20L9.8 13.2L3 11L9.8 8.8L12 2Z" fill="#D51E2D"/>
+                </svg>
+              </span>
+              <h3>Asistente de Selección de Combustible</h3>
+              <span class="sim-tag">Simulación interactiva</span>
+            </div>
+            <div class="form-grid-3">
+              <div class="form-group">
+                <label for="sim-veh-type">Tipo de vehículo</label>
+                <select id="sim-veh-type" class="form-select">
+                  <option value="sedan">Auto Sedán / Hatchback</option>
+                  <option value="suv">Camioneta SUV / Crossover</option>
+                  <option value="pickup">Pickup / Motor Diésel</option>
+                  <option value="turbo">Vehículo Turbo / Alta Compresión</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="sim-veh-year">Año de fabricación</label>
+                <select id="sim-veh-year" class="form-select">
+                  <option value="moderno">2018 - 2026</option>
+                  <option value="intermedio">2010 - 2017</option>
+                  <option value="clasico">Anterior a 2010</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="sim-veh-use">Uso principal</label>
+                <select id="sim-veh-use" class="form-select">
+                  <option value="ciudad">Tráfico urbano diario</option>
+                  <option value="carretera">Viajes largos en carretera</option>
+                </select>
+              </div>
+            </div>
+            <button id="run-cond-pa-sim" class="btn btn-primary">Generar recomendación</button>
+            <div id="cond-pa-sim-output" class="pa-sim-result-box"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           INTERFAZ 2: TRANSPORTISTAS INDEPENDIENTES
+      ====================================================================== -->
+      <section id="segment-transportistas" class="segment-container" aria-label="Portal Transportistas Independientes">
+
+        <!-- VISTA 2.1: INICIO / PLANIFICAR RUTA -->
+        <div id="view-trans-inicio" class="view-section active">
+          <div class="page-header">
+            <h1>Planifica tu recorrido</h1>
+            <p class="page-subtitle">Traza tu ruta de carga o transporte interprovincial y asegura abastecimiento estratégico en estaciones PETROPERÚ.</p>
+          </div>
+
+          <!-- BARRA DE PLANIFICACIÓN ORIGEN / DESTINO -->
+          <div class="route-planner-bar">
+            <div class="route-input-box">
+              <span class="input-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D51E2D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="10" r="3"></circle>
+                  <path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 1 0-16 0c0 3 2.7 6.9 8 11.7z"></path>
+                </svg>
+              </span>
+              <input type="text" id="route-origin-input" class="search-input" value="Lima (Terminal Callao)" placeholder="Punto de origen" aria-label="Punto de origen">
+            </div>
+
+            <button id="swap-route-btn" class="swap-btn" title="Intercambiar origen y destino" aria-label="Intercambiar origen y destino">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="17 1 21 5 17 9"></polyline>
+                <path d="M3 11V9a4 4 0 0 1 4-4h14"></path>
+                <polyline points="7 23 3 19 7 15"></polyline>
+                <path d="M21 13v2a4 4 0 0 1-4 4H3"></path>
+              </svg>
+            </button>
+
+            <div class="route-input-box">
+              <span class="input-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2D3134" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <input type="text" id="route-dest-input" class="search-input" value="Ica (Panamericana Sur)" placeholder="Punto de destino" aria-label="Punto de destino">
+            </div>
+
+            <button id="search-route-btn" class="btn btn-primary route-submit-btn">
+              Buscar ruta
+            </button>
+          </div>
+
+          <!-- ÁREA DIVIDIDA: RUTA SUGERIDA (IZQUIERDA) + MAPA ILUSTRATIVO (DERECHA) -->
+          <div class="route-workspace-grid">
+            <!-- COLUMNA IZQUIERDA: RUTA SUGERIDA POR PETROASISTE -->
+            <div class="white-card route-summary-card">
+              <div class="route-card-header">
+                <div class="pa-badge-row">
+                  <span class="pa-ai-icon">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                      <path d="M12 2L14.2 8.8L21 11L14.2 13.2L12 20L9.8 13.2L3 11L9.8 8.8L12 2Z" fill="#D51E2D"/>
+                    </svg>
+                  </span>
+                  <span class="pa-label">Ruta sugerida por PetroAsiste</span>
+                </div>
+                <h2 id="route-display-title">Lima &rarr; Ica</h2>
+              </div>
+
+              <!-- KPIs DE DISTANCIA Y TIEMPO -->
+              <div class="route-metrics">
+                <div class="metric-box">
+                  <span class="metric-label">Distancia total</span>
+                  <strong class="metric-value" id="route-total-km">304 km</strong>
+                </div>
+                <div class="metric-box">
+                  <span class="metric-label">Tiempo estimado</span>
+                  <strong class="metric-value" id="route-total-time">4 h 25 min</strong>
+                </div>
+              </div>
+
+              <div class="stops-section-header">
+                <h3>Paradas recomendadas</h3>
+                <span class="stops-counter" id="stops-count-label">3 estaciones</span>
+              </div>
+
+              <!-- LISTA DINÁMICA DE PARADAS -->
+              <ul id="route-stops-list" class="stops-list"></ul>
+
+              <!-- BOTONES DE ACCIÓN DE RUTA -->
+              <div class="route-card-actions">
+                <button id="edit-stops-btn" class="btn btn-outline">Editar paradas</button>
+                <button id="save-route-btn" class="btn btn-primary">Guardar ruta</button>
+              </div>
+            </div>
+
+            <!-- COLUMNA DERECHA: MAPA ILUSTRATIVO VECTORIAL -->
+            <div class="white-card map-container-card">
+              <div class="map-toolbar">
+                <span class="map-title-tag">Mapa de corredor logístico</span>
+                <div class="map-zoom-controls">
+                  <button id="map-zoom-in" class="zoom-btn" title="Acercar mapa" aria-label="Acercar mapa">+</button>
+                  <button id="map-zoom-reset" class="zoom-btn text" title="Restablecer vista" aria-label="Restablecer vista">100%</button>
+                  <button id="map-zoom-out" class="zoom-btn" title="Alejar mapa" aria-label="Alejar mapa">&minus;</button>
+                </div>
+              </div>
+
+              <div class="map-viewport" id="map-viewport">
+                <svg id="route-svg-map" viewBox="0 0 640 440" width="100%" height="100%" role="img" aria-label="Mapa ilustrativo de la ruta y estaciones">
+                  <g id="map-transform-group" transform="translate(0,0) scale(1)">
+                    <!-- FONDO VERDE CLARO TERRENO -->
+                    <rect x="0" y="0" width="640" height="440" fill="#E8F3EA"/>
+
+                    <!-- ZONAS DE TERRENO Y RELIEVE -->
+                    <path d="M0 0 H190 C175 95 215 165 180 260 C150 340 190 390 165 440 H0 Z" fill="#D5E8F2"/>
+                    <path d="M230 30 Q330 10 420 65 T610 110 L640 240 Q520 260 450 200 T260 150 Z" fill="#DCECD9"/>
+                    <path d="M350 270 Q460 250 560 310 T640 420 L310 440 Q290 350 350 270 Z" fill="#D7E8D4"/>
+                    <!-- Curvas topográficas sutiles -->
+                    <path d="M440 40 C490 70 530 50 580 90" stroke="#C3DBC2" stroke-width="2" fill="none"/>
+                    <path d="M410 310 C470 330 510 300 590 350" stroke="#C3DBC2" stroke-width="2" fill="none"/>
+
+                    <!-- RED DE CARRETERAS SECUNDARIAS -->
+                    <path d="M180 120 L360 95 L540 140" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round"/>
+                    <path d="M240 260 L440 240 L600 290" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round"/>
+
+                    <!-- AUTOPISTA PRINCIPAL BASE -->
+                    <path d="M195 65 C235 135 225 195 285 245 C345 295 365 345 435 385" stroke="#FFFFFF" stroke-width="14" fill="none" stroke-linecap="round"/>
+
+                    <!-- LÍNEA ROJA DE RECORRIDO -->
+                    <path id="map-route-line" d="M195 65 C235 135 225 195 285 245 C345 295 365 345 435 385" stroke="#D51E2D" stroke-width="5" stroke-dasharray="10 6" fill="none" stroke-linecap="round"/>
+
+                    <!-- ESTACIONES DE COMBUSTIBLE EN RUTA (DINÁMICAS) -->
+                    <g id="map-stations-layer"></g>
+
+                    <!-- MARCADOR ORIGEN -->
+                    <g id="map-origin-marker" transform="translate(195, 65)">
+                      <circle cx="0" cy="0" r="10" fill="#D51E2D" stroke="#FFFFFF" stroke-width="3"/>
+                      <rect x="14" y="-13" width="128" height="24" rx="5" fill="#2D3134"/>
+                      <text id="map-origin-label" x="22" y="3" fill="#FFFFFF" font-size="11" font-weight="600" font-family="Inter, sans-serif">Origen: Lima</text>
+                    </g>
+
+                    <!-- MARCADOR DESTINO -->
+                    <g id="map-dest-marker" transform="translate(435, 385)">
+                      <circle cx="0" cy="0" r="10" fill="#2D3134" stroke="#FFFFFF" stroke-width="3"/>
+                      <rect x="14" y="-13" width="128" height="24" rx="5" fill="#D51E2D"/>
+                      <text id="map-dest-label" x="22" y="3" fill="#FFFFFF" font-size="11" font-weight="600" font-family="Inter, sans-serif">Destino: Ica</text>
+                    </g>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="map-legend">
+                <span class="legend-item"><i class="dot-red"></i> Ruta trazada</span>
+                <span class="legend-item"><i class="dot-station"></i> Estación PETROPERÚ</span>
+                <span class="legend-item"><i class="dot-dark"></i> Punto destino</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- VISTA 2.2: PLANIFICAR RUTA (ACCESO DIRECTO AL PLANIFICADOR) -->
+        <div id="view-trans-planificar" class="view-section">
+          <div class="page-header">
+            <h1>Configuración Avanzada de Viaje</h1>
+            <p class="page-subtitle">Ajusta la capacidad de tu tanque y el rendimiento promedio para calcular autonomía exacta.</p>
+          </div>
+          <div class="white-card">
+            <div class="form-grid-3">
+              <div class="form-group">
+                <label for="truck-tank-cap">Capacidad de tanque (Galones)</label>
+                <input type="number" id="truck-tank-cap" class="form-input" value="120" min="30" max="400">
+              </div>
+              <div class="form-group">
+                <label for="truck-efficiency">Rendimiento promedio (km/gal)</label>
+                <input type="number" id="truck-efficiency" class="form-input" value="11" min="4" max="30">
+              </div>
+              <div class="form-group">
+                <label for="truck-fuel-type">Combustible de flota</label>
+                <select id="truck-fuel-type" class="form-select">
+                  <option value="Diésel B5 S-50 UV">Diésel B5 S-50 UV</option>
+                  <option value="Gasohol Regular">Gasohol Regular</option>
+                </select>
+              </div>
+            </div>
+            <div class="autonomy-banner">
+              <span>Autonomía máxima estimada con tanque lleno:</span>
+              <strong id="truck-autonomy-output">1,320 km</strong>
+            </div>
+            <button id="apply-truck-settings-btn" class="btn btn-primary">Volver al mapa con estos parámetros</button>
+          </div>
+        </div>
+
+        <!-- VISTA 2.3: ESTACIONES DE CARGA PESADA -->
+        <div id="view-trans-estaciones" class="view-section">
+          <div class="page-header">
+            <h1>Estaciones con Patio de Maniobras</h1>
+            <p class="page-subtitle">Puntos de abastecimiento habilitados para transporte de carga pesada y buses.</p>
+          </div>
+          <div id="trans-stations-grid" class="cards-grid-2"></div>
+        </div>
+
+        <!-- VISTA 2.4: MIS RUTAS GUARDADAS -->
+        <div id="view-trans-misrutas" class="view-section">
+          <div class="page-header">
+            <h1>Mis Rutas Guardadas</h1>
+            <p class="page-subtitle">Consulta, carga o elimina tus recorridos almacenados en el navegador.</p>
+          </div>
+          <div id="saved-routes-container" class="cards-grid-2"></div>
+        </div>
+
+        <!-- VISTA 2.5: PETROASISTE TRANSPORTISTAS -->
+        <div id="view-trans-petroasiste" class="view-section">
+          <div class="page-header">
+            <h1>PetroAsiste · Optimización Logística</h1>
+            <p class="page-subtitle">Asistente simulado para recomendaciones de repostaje en ruta.</p>
+          </div>
+          <div class="petroasiste-interactive-panel">
+            <div class="pa-sim-header">
+              <span class="pa-ai-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 2L14.2 8.8L21 11L14.2 13.2L12 20L9.8 13.2L3 11L9.8 8.8L12 2Z" fill="#D51E2D"/>
+                </svg>
+              </span>
+              <h3>Consultor de Abastecimiento en Carretera</h3>
+              <span class="sim-tag">Simulación interactiva</span>
+            </div>
+            <p class="mb-16">Selecciona un corredor vial para recibir alertas de stock y sugerencias de parada:</p>
+            <div class="corridor-buttons">
+              <button class="btn btn-outline corridor-sim-btn" data-corridor="sur">Panamericana Sur (Lima - Arequipa)</button>
+              <button class="btn btn-outline corridor-sim-btn" data-corridor="norte">Panamericana Norte (Lima - Trujillo)</button>
+              <button class="btn btn-outline corridor-sim-btn" data-corridor="centro">Carretera Central (Lima - Huancayo)</button>
+            </div>
+            <div id="trans-pa-sim-output" class="pa-sim-result-box">
+              Selecciona un corredor vial para analizar el estado de abastecimiento en ruta.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           INTERFAZ 3: EMPRESAS INDUSTRIALES Y COMPRADORES MAYORISTAS
+      ====================================================================== -->
+      <section id="segment-empresas" class="segment-container" aria-label="Portal Empresas Industriales">
+
+        <!-- VISTA 3.1: INICIO / SOLICITAR COTIZACIÓN -->
+        <div id="view-emp-inicio" class="view-section active">
+          <div class="page-header">
+            <h1>Solicitar cotización</h1>
+            <p class="page-subtitle">Gestiona pedidos mayoristas y abastecimiento directo en planta con respaldo operativo de PETROPERÚ.</p>
+          </div>
+
+          <!-- INDICADOR DE PROGRESO HORIZONTAL DE 3 PASOS -->
+          <div class="stepper-container" role="navigation" aria-label="Pasos de solicitud de cotización">
+            <div class="step-item active" data-step="1">
+              <div class="step-circle">1</div>
+              <span class="step-label">Datos de la solicitud</span>
+            </div>
+            <div class="step-line" id="step-line-1"></div>
+            <div class="step-item" data-step="2">
+              <div class="step-circle">2</div>
+              <span class="step-label">Documentos</span>
+            </div>
+            <div class="step-line" id="step-line-2"></div>
+            <div class="step-item" data-step="3">
+              <div class="step-circle">3</div>
+              <span class="step-label">Resumen</span>
+            </div>
+          </div>
+
+          <!-- LAYOUT DE 2 COLUMNAS PARA COTIZACIÓN -->
+          <div class="enterprise-workspace-grid">
+            <!-- COLUMNA IZQUIERDA: FORMULARIO MULTI-PASO -->
+            <div class="white-card enterprise-form-card">
+
+              <!-- PASO 1: DATOS DE LA SOLICITUD -->
+              <div id="quote-step-1" class="quote-step-pane active">
+                <h2 class="card-section-title">Datos de la solicitud</h2>
+                <p class="card-section-desc">Completa los parámetros comerciales para calcular tu cotización mayorista.</p>
+
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="emp-fuel-type">Tipo de combustible *</label>
+                    <select id="emp-fuel-type" class="form-select" required>
+                      <option value="">Seleccionar combustible...</option>
+                      <option value="Diésel B5 S-50 Industrial">Diésel B5 S-50 Industrial</option>
+                      <option value="Petróleo Industrial N° 6">Petróleo Industrial N° 6</option>
+                      <option value="Petróleo Industrial N° 500">Petróleo Industrial N° 500</option>
+                      <option value="Gasohol Regular Mayorista">Gasohol Regular Mayorista</option>
+                      <option value="Turbo A-1">Turbo A-1</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="emp-volume">Volumen estimado (Galones) *</label>
+                    <input type="number" id="emp-volume" class="form-input" placeholder="Ej. 5000" min="500" step="100" required>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="emp-delivery-date">Fecha de entrega requerida *</label>
+                    <input type="date" id="emp-delivery-date" class="form-input" required>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="emp-delivery-place">Lugar de entrega *</label>
+                    <input type="text" id="emp-delivery-place" class="form-input" placeholder="Ej. Planta Industrial Lurín - Km 34" required>
+                  </div>
+                </div>
+
+                <div class="form-group mt-16">
+                  <label for="emp-company-name">Razón Social / RUC (Opcional)</label>
+                  <input type="text" id="emp-company-name" class="form-input" value="Industrias Metalúrgicas del Sur S.A.C. - RUC 20514892310">
+                </div>
+
+                <div id="emp-step1-error" class="form-error-msg hidden" role="alert">
+                  Por favor completa todos los campos obligatorios marcados con (*).
+                </div>
+
+                <div class="form-footer-actions">
+                  <button type="button" id="emp-cancel-btn" class="btn btn-outline">Cancelar</button>
+                  <button type="button" id="emp-to-step2-btn" class="btn btn-primary">Continuar</button>
+                </div>
+              </div>
+
+              <!-- PASO 2: DOCUMENTOS -->
+              <div id="quote-step-2" class="quote-step-pane">
+                <h2 class="card-section-title">Adjuntar documentación comercial</h2>
+                <p class="card-section-desc">Verifica los requisitos marcados y adjunta archivos de respaldo para validar tu expediente.</p>
+
+                <div class="doc-upload-list">
+                  <div class="doc-upload-item">
+                    <div class="doc-info">
+                      <strong>1. Ficha RUC actualizada (SUNAT)</strong>
+                      <span id="file-label-ruc" class="file-status">Sin archivo adjunto</span>
+                    </div>
+                    <button type="button" class="btn btn-outline btn-sm mock-upload-btn" data-doc="ruc" data-filename="Ficha_RUC_2026.pdf">
+                      Adjuntar ejemplo
+                    </button>
+                  </div>
+
+                  <div class="doc-upload-item">
+                    <div class="doc-info">
+                      <strong>2. Registro de Hidrocarburos / Ficha de Consumidor Directo</strong>
+                      <span id="file-label-ficha" class="file-status">Sin archivo adjunto</span>
+                    </div>
+                    <button type="button" class="btn btn-outline btn-sm mock-upload-btn" data-doc="ficha" data-filename="Ficha_Consumidor_OSINERGMIN.pdf">
+                      Adjuntar ejemplo
+                    </button>
+                  </div>
+
+                  <div class="doc-upload-item">
+                    <div class="doc-info">
+                      <strong>3. Carta de solicitud o Contrato vigente</strong>
+                      <span id="file-label-contrato" class="file-status">Sin archivo adjunto</span>
+                    </div>
+                    <button type="button" class="btn btn-outline btn-sm mock-upload-btn" data-doc="contrato" data-filename="Carta_Solicitud_Abastecimiento.pdf">
+                      Adjuntar ejemplo
+                    </button>
+                  </div>
+
+                  <div class="doc-upload-item">
+                    <div class="doc-info">
+                      <strong>4. Autorización de recepción y descarga en planta</strong>
+                      <span id="file-label-autorizacion" class="file-status">Sin archivo adjunto</span>
+                    </div>
+                    <button type="button" class="btn btn-outline btn-sm mock-upload-btn" data-doc="autorizacion" data-filename="Autorizacion_Descarga_Planta.pdf">
+                      Adjuntar ejemplo
+                    </button>
+                  </div>
+                </div>
+
+                <div class="form-footer-actions">
+                  <button type="button" id="emp-back-step1-btn" class="btn btn-outline">Atrás</button>
+                  <button type="button" id="emp-to-step3-btn" class="btn btn-primary">Continuar</button>
+                </div>
+              </div>
+
+              <!-- PASO 3: RESUMEN Y CONFIRMACIÓN -->
+              <div id="quote-step-3" class="quote-step-pane">
+                <h2 class="card-section-title">Resumen de la solicitud</h2>
+                <p class="card-section-desc">Revisa cuidadosamente los datos ingresados antes de generar tu orden de cotización.</p>
+
+                <div class="summary-review-box">
+                  <div class="summary-row">
+                    <span>Empresa solicitante:</span>
+                    <strong id="rev-company">-</strong>
+                  </div>
+                  <div class="summary-row">
+                    <span>Combustible requerido:</span>
+                    <strong id="rev-fuel">-</strong>
+                  </div>
+                  <div class="summary-row">
+                    <span>Volumen estimado:</span>
+                    <strong id="rev-volume">-</strong>
+                  </div>
+                  <div class="summary-row">
+                    <span>Fecha de entrega:</span>
+                    <strong id="rev-date">-</strong>
+                  </div>
+                  <div class="summary-row">
+                    <span>Lugar de entrega:</span>
+                    <strong id="rev-place">-</strong>
+                  </div>
+                  <div class="summary-row">
+                    <span>Requisitos verificados:</span>
+                    <strong id="rev-docs-count">-</strong>
+                  </div>
+                  <div class="summary-row highlight">
+                    <span>Monto referencial estimado:</span>
+                    <strong id="rev-estimated-total">S/ 0.00</strong>
+                  </div>
+                </div>
+
+                <div id="quote-confirmation-banner" class="confirmation-success-box hidden">
+                  <div class="confirm-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#15803D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                  </div>
+                  <div>
+                    <h3>¡Solicitud registrada correctamente!</h3>
+                    <p>Código de operación: <strong id="generated-op-code">PP-COT-2026-0000</strong></p>
+                    <p class="small-note">Tu solicitud ya está disponible en la sección «Mis pedidos».</p>
+                  </div>
+                </div>
+
+                <div class="form-footer-actions" id="step3-actions-row">
+                  <button type="button" id="emp-back-step2-btn" class="btn btn-outline">Atrás</button>
+                  <button type="button" id="emp-confirm-quote-btn" class="btn btn-primary">Confirmar solicitud</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- COLUMNA DERECHA: REQUISITOS + ASISTENCIA PETROASISTE -->
+            <div class="enterprise-side-column">
+              <!-- TARJETA REQUISITOS -->
+              <div class="white-card requirements-card">
+                <div class="req-header">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D51E2D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <polyline points="9 15 11 17 15 13"></polyline>
+                  </svg>
+                  <h3>Requisitos</h3>
+                </div>
+                <p class="req-subtitle">Marca los documentos que ya tienes disponibles:</p>
+
+                <ul class="checklist-items">
+                  <li>
+                    <label class="checkbox-label">
+                      <input type="checkbox" class="req-checkbox" data-req="ruc" checked>
+                      <span>RUC de la empresa</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="checkbox-label">
+                      <input type="checkbox" class="req-checkbox" data-req="ficha" checked>
+                      <span>Ficha de consumidor</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="checkbox-label">
+                      <input type="checkbox" class="req-checkbox" data-req="contrato">
+                      <span>Contrato o carta de solicitud</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="checkbox-label">
+                      <input type="checkbox" class="req-checkbox" data-req="autorizacion">
+                      <span>Autorización de recepción</span>
+                    </label>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- PANEL INFERIOR: ASISTENCIA PETROASISTE -->
+              <div class="petroasiste-mini-card">
+                <div class="pa-badge-row">
+                  <span class="pa-ai-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                      <path d="M12 2L14.2 8.8L21 11L14.2 13.2L12 20L9.8 13.2L3 11L9.8 8.8L12 2Z" fill="#D51E2D"/>
+                      <circle cx="19" cy="4" r="1.5" fill="#D51E2D"/>
+                    </svg>
+                  </span>
+                  <strong>Asistencia PetroAsiste</strong>
+                </div>
+                <p>¿Tienes dudas sobre los requisitos regulatorios o la ficha de consumidor directo? Consulta nuestra guía asistida.</p>
+                <button type="button" id="open-emp-pa-modal" class="btn btn-outline btn-sm full-width">Consultar dudas sobre requisitos</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- VISTA 3.2: COTIZACIONES (ACCESO DIRECTO AL FORMULARIO) -->
+        <div id="view-emp-cotizaciones" class="view-section">
+          <div class="page-header">
+            <h1>Historial de Cotizaciones</h1>
+            <p class="page-subtitle">Consulta el estado de tus cotizaciones enviadas o inicia una nueva solicitud.</p>
+          </div>
+          <div id="emp-quotes-history-list" class="cards-grid-2"></div>
+        </div>
+
+        <!-- VISTA 3.3: MIS PEDIDOS -->
+        <div id="view-emp-pedidos" class="view-section">
+          <div class="page-header">
+            <h1>Mis Pedidos Mayoristas</h1>
+            <p class="page-subtitle">Seguimiento logístico de órdenes confirmadas y programación de cisternas.</p>
+          </div>
+          <div id="emp-orders-list" class="cards-grid-2"></div>
+        </div>
+
+        <!-- VISTA 3.4: DOCUMENTOS EMPRESARIALES -->
+        <div id="view-emp-documentos" class="view-section">
+          <div class="page-header">
+            <h1>Repositorio de Documentos</h1>
+            <p class="page-subtitle">Documentación habilitante registrada en tu cuenta corporativa.</p>
+          </div>
+          <div class="white-card">
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Documento</th>
+                    <th>Entidad Emisora</th>
+                    <th>Vigencia</th>
+                    <th>Estado</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Ficha RUC Activa y Habida</strong></td>
+                    <td>SUNAT</td>
+                    <td>Vigente 2026</td>
+                    <td><span class="status-pill ok">Validado</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Registro de Consumidor Directo</strong></td>
+                    <td>OSINERGMIN</td>
+                    <td>Hasta Dic 2027</td>
+                    <td><span class="status-pill ok">Validado</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Certificado de Seguridad de Tanques</strong></td>
+                    <td>ITSE / Defensa Civil</td>
+                    <td>Renovación en 45 días</td>
+                    <td><span class="status-pill warn">Por renovar</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- VISTA 3.5: PETROASISTE EMPRESAS -->
+        <div id="view-emp-petroasiste" class="view-section">
+          <div class="page-header">
+            <h1>PetroAsiste · Soporte Normativo B2B</h1>
+            <p class="page-subtitle">Resuelve consultas frecuentes sobre requisitos OSINERGMIN y despacho industrial.</p>
+          </div>
+          <div class="petroasiste-interactive-panel">
+            <div class="pa-sim-header">
+              <span class="pa-ai-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 2L14.2 8.8L21 11L14.2 13.2L12 20L9.8 13.2L3 11L9.8 8.8L12 2Z" fill="#D51E2D"/>
+                </svg>
+              </span>
+              <h3>Asistente de Requisitos Corporativos</h3>
+              <span class="sim-tag">Simulación interactiva</span>
+            </div>
+            <div class="corridor-buttons">
+              <button class="btn btn-outline emp-faq-btn" data-faq="ficha">¿Qué es la Ficha de Consumidor Directo?</button>
+              <button class="btn btn-outline emp-faq-btn" data-faq="volumen">¿Cuál es el pedido mínimo por cisterna?</button>
+              <button class="btn btn-outline emp-faq-btn" data-faq="recepcion">Requisitos de seguridad para descarga en planta</button>
+            </div>
+            <div id="emp-pa-sim-output" class="pa-sim-result-box">
+              Selecciona una consulta frecuente para visualizar la orientación normativa de PetroAsiste.
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- =====================================================================
+       MODALES INTERACTIVOS
+  ====================================================================== -->
+  <div id="app-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modal-title">Detalle</h3>
+        <button id="modal-close-btn" class="icon-btn" aria-label="Cerrar ventana">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div class="modal-footer" id="modal-footer">
+        <button id="modal-ok-btn" class="btn btn-primary">Entendido</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST DE NOTIFICACIÓN RÁPIDA -->
+  <div id="toast-notification" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
